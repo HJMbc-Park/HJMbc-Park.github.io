@@ -47,6 +47,12 @@ faq:
 - 수건과 면도기를 같이 쓰는지
 - 이전에 받은 제거 치료
 
+▶ 관련 질문노트(티스토리): [편평사마귀 재발과 면역력 질문노트](https://hjmbc-park.tistory.com/72)
+
+▶ 관련 질문노트(티스토리): [임신·출산 전후 편평사마귀 질문노트](https://hjmbc-park.tistory.com/65)
+
+▶ 함께 보면 좋은 글: [임신·출산 중 편평사마귀, 아기에게 옮을까]({{ '/posts/bucheon-flat-wart-pregnancy-baby-contagion-question/' | relative_url }})
+
 ## 진료 정보
 
 화접몽한의원 부천점 · 박서연 한의사 · 경기 부천시 원미구 상동 길주로 91 비잔티움 4층 401호 (상동역 인근) · 032-322-8216, 032-322-8217

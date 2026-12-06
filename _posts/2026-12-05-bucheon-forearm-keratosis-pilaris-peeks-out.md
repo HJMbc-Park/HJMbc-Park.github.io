@@ -41,6 +41,12 @@ faq:
 - 뜯어서 남은 자국이나 색소가 있는지
 - 이전에 받은 치료
 
+▶ 관련 질문노트(티스토리): [모공각화증, 결혼식 전 드레스 질문노트](https://hjmbc-park.tistory.com/71)
+
+▶ 관련 질문노트(티스토리): [모공각화증과 여드름 얼룩진 피부 질문노트](https://hjmbc-park.tistory.com/62)
+
+▶ 함께 보면 좋은 글: [위팔·아래팔 모공각화증]({{ '/posts/bucheon-upper-lower-arm-keratosis-pilaris-short-sleeves/' | relative_url }})
+
 ## 진료 정보
 
 화접몽한의원 부천점 · 박서연 한의사 · 경기 부천시 원미구 상동 길주로 91 비잔티움 4층 401호 (상동역 인근) · 032-322-8216, 032-322-8217
